@@ -3,9 +3,9 @@
 
 ### Contributors:  
 Gyumin Kim  
-Eunji Sim  
 Youngsam Kim  
 Minhyeok Lee  
+Eunji Sim  
   
 https://colab.research.google.com/drive/1jMdaGONcrvT46_Do1NIqEvrpZwal3YVH?usp=sharing  
 Use 'PySCF' for operation  
