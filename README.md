@@ -1,4 +1,4 @@
-# TCCL_Tutorial
+# Hartree-Fock DFT Tutorial
 ### Files need for TCCL Tutorial Colaboratory
 
 ### Contributors:  
